@@ -46,6 +46,7 @@ const DATA = {
     { name:"Portfolio-3",     url:"https://yasirawaninfodev.vercel.app/",                   icon:"fa-solid fa-globe",          color:"#07f213",  category:"Professional" },
     { name:"AI-Internship Portfolio",     url:"https://yasirawaninfo-ai.vercel.app/",       icon:"fa-solid fa-globe",          color:"#f20707",  category:"Professional" },
     { name:"Behance",     url:"https://www.behance.net/muhammadyasir206",              icon:"fa-solid fa-palette",          color:"rgba(111, 203, 99, 0.57)",  category:"Graphic" },
+    { name:"Devlyo", url:"https://devlyo.com/u/YasirAwan4831",  icon:"fa-solid fa-letter-d", color:"rgb(34, 245, 7)", category:"Developer Profession" },
   ]
 };
 
