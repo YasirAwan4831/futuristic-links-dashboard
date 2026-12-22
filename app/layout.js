@@ -33,8 +33,8 @@ export const metadata = {
     description: "Central hub for all links by Muhammad Yasir.",
     images: ["/icon/avatar.svg"]
   },
-  manifest: "/site.webmanifest",
-  favicon: "/icon/avatar.svg",
+  manifest: "/futuristic-links-dashboard/site.webmanifest",
+  favicon: "/futuristic-links-dashboard/icon/avatar.svg",
   metadataBase: new URL("https://yasirawan4831.github.io/futuristic-links-dashboard/")
 };
 
