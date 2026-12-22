@@ -1,238 +1,122 @@
-<div align="center">
-<!-- ══════════════════════════════════════════════════════
-     HEADER WAVE
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5ff,30:7b00ff,70:ff00c8,100:00f5ff&height=240&section=header&text=Futuristic%20Links%20Dashboard&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Muhammad%20Yasir%20%7C%20Full-Stack%20Web%20Developer%20%7C%20Pakistan%20🇵🇰&descAlignY=62&descSize=17&animation=fadeIn&stroke=00f5ff&strokeWidth=1" width="100%"/>
-<!-- ══════════════════════════════════════════════════════
-     TYPING ANIMATION
+# Futuristic Links Dashboard
+
+![Futuristic Links Dashboard Banner](https://capsule-render.vercel.app/api?type=waving&color=0:00f5ff,30:7b00ff,70:ff00c8,100:00f5ff&height=200&section=header&text=Futuristic%20Links%20Dashboard&fontSize=36&fontColor=ffffff&fontAlignY=40&desc=Built%20with%20Next.js%20%7C%20React%20%2B%20GSAP&descAlignY=62&animation=fadeIn&stroke=00f5ff&strokeWidth=1)
+
+> A sleek, fully-featured link-in-bio dashboard built with **Next.js 16.5.3**, **React 18.3.1**, and **GSAP 3.12**. Showcase all your social, professional, and developer profiles in one beautifully animated interface with particle backgrounds, theme toggling, and responsive grid layouts.
+
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3200&pause=1200&color=00F5FF&center=true&vCenter=true&repeat=true&width=900&lines=AI-Powered+Particle+Background;Dark+%2F+Light+Theme+Toggle;26%2B+Social+%26+Professional+Links;Built+with+Vanilla+JavaScript+%26+GSAP+3.12;Copy+Link+%2B+Stats+Counter+%2B+Loading+Screen;SEO+Optimized+%7C+Schema.org+%7C+Open+Graph+%7C+Twitter+Card"
-      alt="Typing SVG"
-    />
+  <a href="https://yasirawan4831.github.io/futuristic-links-dashboard/">
+    <img src="https://img.shields.io/badge▶%20Live%20Demo-00f5ff?style=for-the-badge&labelColor=0a0a0a&logo=googlechrome&logoColor=00f5ff" alt="Live Demo" height="42"/>
+  </a>
+  <a href="https://github.com/YasirAwan4831/futuristic-links-dashboard/stargazers">
+    <img src="https://img.shields.io/github/stars/YasirAwan4831/futuristic-links-dashboard?style=for-the-badge&color=ffb700&labelColor=0d0d0d&logo=github" alt="Stars"/>
+  </a>
+  <a href="https://github.com/YasirAwan4831/futuristic-links-dashboard/fork">
+    <img src="https://img.shields.io/github/forks/YasirAwan4831/futuristic-links-dashboard?style=for-the-badge&color=7b00ff&labelColor=0d0d0d&logo=github" alt="Forks"/>
   </a>
 </p>
-<br/>
-<!-- ══════════════════════════════════════════════════════
-     LIVE DEMO + REPO BADGES
-<a href="https://yasirawan4831.github.io/futuristic-links-dashboard/">
-  <img src="https://img.shields.io/badge/🌐%20Live%20Demo-Click%20Here-00f5ff?style=for-the-badge&labelColor=0d0d0d" alt="Live Demo"/>
-</a>
-&nbsp;
-<a href="https://github.com/YasirAwan4831/futuristic-links-dashboard/stargazers">
-  <img src="https://img.shields.io/github/stars/YasirAwan4831/futuristic-links-dashboard?style=for-the-badge&color=ffb700&labelColor=0d0d0d&logo=github" alt="Stars"/>
-</a>
-&nbsp;
-<a href="https://github.com/YasirAwan4831/futuristic-links-dashboard/network/members">
-  <img src="https://img.shields.io/github/forks/YasirAwan4831/futuristic-links-dashboard?style=for-the-badge&color=7b00ff&labelColor=0d0d0d&logo=github" alt="Forks"/>
-</a>
-&nbsp;
-<a href="https://github.com/YasirAwan4831/futuristic-links-dashboard/issues">
-  <img src="https://img.shields.io/github/issues/YasirAwan4831/futuristic-links-dashboard?style=for-the-badge&color=ff00c8&labelColor=0d0d0d&logo=github" alt="Issues"/>
-</a>
-&nbsp;
-<a href="https://github.com/YasirAwan4831/futuristic-links-dashboard/blob/main/LICENSE">
-  <img src="https://img.shields.io/github/license/YasirAwan4831/futuristic-links-dashboard?style=for-the-badge&color=0dff7a&labelColor=0d0d0d" alt="License"/>
-</a>
-<br/><br/>
-<!-- ══════════════════════════════════════════════════════
-     VISITOR COUNTER
-<img src="https://komarev.com/ghpvc/?username=YasirAwan4831&label=Profile+Views&color=00f5ff&style=for-the-badge" alt="Profile Views"/>
-&nbsp;
-<img src="https://img.shields.io/github/last-commit/YasirAwan4831/futuristic-links-dashboard?style=for-the-badge&color=ff00c8&labelColor=0d0d0d&logo=github&label=Last+Updated" alt="Last Commit"/>
-<br/><br/>
-<!-- ══════════════════════════════════════════════════════
-     TECH STACK BADGES
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-&nbsp;
-<img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Font_Awesome-528DD7?style=for-the-badge&logo=fontawesome&logoColor=white"/>
-<br/><br/>
-<!-- ══════════════════════════════════════════════════════
-     STATUS BADGES
-<img src="https://img.shields.io/badge/Maintained-Yes-0dff7a?style=flat-square&logo=checkmarx&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Responsive-Yes-00f5ff?style=flat-square"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Open%20Source-Yes-7b00ff?style=flat-square&logo=opensourceinitiative&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/PRs-Welcome-ff00c8?style=flat-square&logo=github&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/No%20Backend-Required-ffb700?style=flat-square"/>
-&nbsp;
-<img src="https://img.shields.io/badge/SEO-Optimized-0dff7a?style=flat-square"/>
-&nbsp;
-<img src="https://img.shields.io/badge/PWA-Ready-00f5ff?style=flat-square&logo=pwa&logoColor=white"/>
-</div>
+
 ---
-📋 Table of Contents
-#	Section
-1	✨ Project Overview
-2	🖥️ Live Preview
-3	🎯 Key Features
-4	🆕 What's New
-5	🛠️ Tech Stack
-6	📁 Project Structure
-7	⚙️ Installation & Usage
-8	🎨 Customization Guide
-9	🔍 SEO Setup
-10	🔗 All Platform Links
-11	📝 Articles & Write-ups
-12	📊 GitHub Stats
-13	📫 Contact
-14	🤝 Contributing
-15	⭐ Support
+
+## 📖 Project Overview
+
+**Futuristic Links Dashboard** is a modern, responsive single-page application that serves as a centralized hub for all your online presence. Built with **Next.js 16.5.3** and **React 18**, it features:
+
+- **AI Particle Background** – Canvas-based floating particle system with 110 animated nodes and connecting lines
+- **Dark/Light Theme Toggle** – Smooth CSS variable transitions with keyboard shortcut (`T` key) and GSAP-animated icon rotation
+- **Glassmorphism Link Cards** – Blurred background with GSAP hover animations (lift, scale, glow, shimmer sweep, rainbow border reveal)
+- **Interactive Copy Link Button** – Appears on hover, copies URL to clipboard with toast notification
+- **Stats Counter** – Four animated stat cards (Platforms, Profiles, Projects, Connect) with count-up animation
+- **Loading Screen** – Three spinning rings (cyan, magenta, green) with animated dots and glowing text
+- **Fully Responsive** – Adapts from desktop (3 columns) to small mobile (1 column)
+- **SEO Optimized** – Complete meta tags, Schema.org, Open Graph, Twitter Cards, robots.txt, sitemap.xml, PWA manifest
+- **Accessibility** – Semantic HTML5, ARIA labels, `prefers-reduced-motion` support, keyboard navigable
+
+![Project Screenshot](https://via.placeholder.com/1200x630/000000/00f5ff?text=Futuristic+Links+Dashboard)
+
 ---
-✨ Project Overview
-<div align="center">
-<img src="https://img.shields.io/badge/Type-Link%20in%20Bio%20Dashboard-00f5ff?style=for-the-badge&labelColor=0d0d0d"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Architecture-100%25%20JavaScript%20Driven-F7DF1E?style=for-the-badge&labelColor=0d0d0d&logo=javascript&logoColor=F7DF1E"/>
-&nbsp;
-<img src="https://img.shields.io/badge/SEO-Schema.org%20%2B%20OG%20%2B%20Twitter-0dff7a?style=for-the-badge&labelColor=0d0d0d"/>
-</div>
-<br/>
-> **Futuristic Links Dashboard** is a sleek, fully JavaScript-powered single-page application that acts as a personal link hub — showcasing all social, professional, and developer profiles in one beautifully animated interface.
-The entire UI is dynamically generated from a single `DATA` object in `main.js` — no frameworks, no build tools, no backend required. Just open `index.html` and it runs.
-```
-📌 No React  ·  No Vue  ·  No Angular  ·  No Build Step  ·  Just Vanilla JS + GSAP
-```
+
+## ✨ Features & Functionality
+
+| Feature | Description |
+|---------|-------------|
+| 🤖 AI Particle Background | Canvas-based system with 110 animated particles, connecting lines, and mouse repulsion effect |
+| 🃏 Interactive Link Cards | Glassmorphism design with 6 GSAP-powered hover animations |
+| 📋 Copy Link Button | Hidden copy button on each card with toast notification and green checkmark success |
+| 📊 Stats Counter | Four animated stat cards with count-up animation on page load |
+| ⏳ Loading Screen | Three spinning rings with animated dots, auto-hides after 1.8s |
+| 🌓 Dark / Light Theme | Always starts in Dark mode, keyboard shortcut (`T`), GSAP rotating icon |
+| 📱 Fully Responsive | Grid layout: Desktop (3 cols), Tablet (2 cols), Mobile (1 column) |
+| ♿ Accessibility | Semantic HTML5, ARIA labels, keyboard navigation, reduced-motion support |
+| 🔍 SEO Full Package | Schema.org (5 types), Open Graph, Twitter Cards, robots.txt, sitemap.xml, PWA manifest |
+
 ---
-🖥️ Live Preview
-<div align="center">
-<a href="https://yasirawan4831.github.io/futuristic-links-dashboard/">
-  <img src="https://img.shields.io/badge/▶%20Open%20Live%20Demo-yasirawan4831.github.io-00f5ff?style=for-the-badge&labelColor=0a0a0a&logo=googlechrome&logoColor=00f5ff" alt="Live Demo" height="42"/>
-</a>
-<br/><br/>
-🌙 Dark Mode	☀️ Light Mode
-Default theme on load	Press `T` or click toggle
-Cyan neon glow effects	Clean minimal UI
-Full particle canvas	Subtle particle canvas
-Deep black background	Soft `#f0f4f8` background
-</div>
+
+## 🛠️ Tech Stack
+
+| Layer | Technology | Purpose |
+|-------|------------|---------|
+| **Markup** | HTML5 | Minimal shell — UI generated by React |
+| **Styling** | CSS3 | CSS variables, glassmorphism, keyframes, responsive design |
+| **Logic** | React 18 + Next.js 16 | Component rendering, routing, data fetching |
+| **Animation** | GSAP 3.12 | Hover, entry, stagger, timeline animations |
+| **Icons** | Font Awesome 6 | Platform icons with brand colors |
+| **Canvas** | Native Browser API | AI particle background |
+| **Fonts** | Google Fonts | Orbitron · Rajdhani · Inter |
+| **Hosting** | GitHub Pages | Free static site hosting |
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,nextjs,react,gsap,vscode&theme=dark" alt="Skills"/>
+</p>
+
 ---
-🎯 Key Features
-<div align="center">
-<img src="https://img.shields.io/badge/26+-Links-00f5ff?style=flat-square"/>
-&nbsp;
-<img src="https://img.shields.io/badge/6-Categories-7b00ff?style=flat-square"/>
-&nbsp;
-<img src="https://img.shields.io/badge/2-Themes-ff00c8?style=flat-square"/>
-&nbsp;
-<img src="https://img.shields.io/badge/3→2→1-Responsive%20Grid-0dff7a?style=flat-square"/>
-&nbsp;
-<img src="https://img.shields.io/badge/5-SEO%20Files-ffb700?style=flat-square"/>
-</div>
-<br/>
-🤖 AI Particle Background
-Canvas-based floating particle system with 110 animated nodes
-Connecting lines rendered between nearby particles
-Mouse repulsion — particles push away from your cursor
-Multi-colored particles: cyan, magenta, green
-Fully responsive — resizes with the browser window
-🃏 Interactive Link Cards
-Glassmorphism design with `backdrop-filter: blur(18px)`
-GSAP-powered hover animations (lift, scale, glow)
-Shimmer sweep effect on hover
-Bottom rainbow glow line reveal on hover
-Rotating rainbow border ring on avatar
-Touch-friendly animations for mobile
-📋 Copy Link Button (New)
-Every card has a hidden copy button — appears on hover
-One click copies the URL to clipboard
-Toast notification confirms the copy
-Turns green with a checkmark on success
-📊 Stats Counter (New)
-4 animated stat cards: Platforms, Profiles, Projects, Connect
-Numbers count up with animation on page load
-Hover effect with cyan glow
-⏳ Loading Screen (New)
-Three spinning rings (cyan, magenta, green)
-Animated dots and glowing text
-Auto-hides after page load (min 1.8s for feel)
-🌓 Dark / Light Theme Toggle
-Always opens in Dark Mode by default
-Smooth CSS variable transitions
-Keyboard shortcut: press `T` to toggle
-Updates `theme-color` meta for mobile browser chrome
-Icon spins on toggle (GSAP)
-📱 Fully Responsive
-Screen	Grid	Card Layout
-Desktop `>960px`	3 columns	Vertical icon + label
-Tablet `600–960px`	2 columns	Vertical icon + label
-Mobile `380–600px`	2 columns	Compact
-Small Mobile `<380px`	1 column	Horizontal
-♿ Accessibility
-Semantic HTML5 with proper ARIA labels
-`prefers-reduced-motion` support
-Keyboard navigable with focus-visible ring
-Screen reader friendly
----
-🆕 What's New
-<div align="center">
-<img src="https://img.shields.io/badge/Version-2.0-00f5ff?style=for-the-badge&labelColor=0d0d0d"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Status-Stable-0dff7a?style=for-the-badge&labelColor=0d0d0d"/>
-</div>
-<br/>
-Feature	Status
-Loading screen with tri-ring animation	✅ Added
-Copy link button on every card	✅ Added
-Stats counter with count-up animation	✅ Added
-Toast notification system	✅ Added
-Rainbow rotating border on avatar	✅ Added
-GSAP timeline entry animations	✅ Improved
-Full SEO meta tags + Schema.org 5-types	✅ Added
-`robots.txt` + `sitemap.xml`	✅ Added
-`site.webmanifest` (PWA ready)	✅ Added
-Font Awesome integrity hash	✅ Added
-`defer` on all scripts	✅ Added
----
-🛠️ Tech Stack
-<div align="center">
-Layer	Technology	Purpose
-Markup	HTML5	Minimal shell — UI generated by JS
-Styling	CSS3	CSS variables, glassmorphism, keyframes
-Logic	Vanilla JavaScript	DOM rendering, theme, scroll, canvas
-Animation	GSAP 3.12	Hover, entry, stagger, timeline
-Icons	Font Awesome 6	Platform icons with brand colors
-Canvas	Native Browser API	AI particle background
-Fonts	Google Fonts	Orbitron · Rajdhani · Inter
-Hosting	GitHub Pages	Free static site hosting
-</div>
-<br/>
-<div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,github,vscode&theme=dark" alt="Skills"/>
-</div>
----
-📁 Project Structure
-```
+
+## 📁 Project Structure
+
+```text
 futuristic-links-dashboard/
-│
-├── 📄 index.html              ← Full SEO shell + Schema.org + OG tags
-│
-├── 📄 robots.txt              ← SEO crawl rules + AI bot blocking
-├── 📄 sitemap.xml             ← 28 URLs with image sitemap
-├── 📄 site.webmanifest        ← PWA manifest (install on home screen)
-│
-├── 📁 assets/
-│   ├── 📁 css/
-│   │   └── 🎨 style.css      ← Loading screen, toast, CSS variables
-│   └── 📁 js/
-│       └── ⚡ main.js         ← DATA object, all UI, canvas, GSAP
-│
-└── 📁 icon/
-    ├── 🖼️ icon.jpeg           ← Favicon / PWA icon
-    └── 🖼️ image (4).png       ← Profile avatar
+├── app/                    # Next.js App Router
+│   ├── layout.js           # Root layout with metadata, favicon, manifest
+│   ├── page.js             # Home page with all components
+│   ├── globals.css         # Global styles with CSS variables
+│   └── components/         # Embedded component directory
+│       ├── MainWrapper.js
+│       ├── Footer.js
+│       ├── Profile.js
+│       ├── LinkCard.js
+│       ├── LinkGrid.js
+│       ├── ParticleBackground.js
+│       ├── ThemeToggle.js
+│       └── ScrollToTop.js
+├── components/             # Legacy components (if any)
+├── public/
+│   ├── favicon.ico         # Favicon (placeholder - update icon/avatar.svg)
+│   ├── icon/
+│   │   ├── avatar.svg      # Main favicon (SVG, referenced in layout & webmanifest)
+│   │   └── image (4).png   # Profile avatar image
+│   ├── robots.txt          # SEO crawler rules + AI bot blocking
+│   ├── sitemap.xml         # 28 URLs + image sitemap
+│   ├── site.webmanifest    # PWA manifest (install on home screen)
+│   ├── next.svg            # Next.js logo
+│   ├── window.svg          # Window icon
+│   ├── globe.svg           # Globe icon
+│   └── file.svg            # File icon
+├── package.json            # Dependencies and scripts
+├── next.config.js          # Next.js configuration (output: export, basePath)
+└── jsconfig.json           # JavaScript language features config
 ```
+
 ---
-⚙️ Installation & Usage
-Option 1 — Run Locally
+
+## ⚙️ Installation & Setup
+
+### Prerequisites
+
+- **Node.js** >= 18.0.0
+- **npm** or **yarn** or **pnpm**
+
+### Development Setup
+
 ```bash
 # 1. Clone the repository
 git clone https://github.com/YasirAwan4831/futuristic-links-dashboard.git
@@ -240,153 +124,168 @@ git clone https://github.com/YasirAwan4831/futuristic-links-dashboard.git
 # 2. Navigate into the folder
 cd futuristic-links-dashboard
 
-# 3. Open in browser
-open index.html          # macOS
-start index.html         # Windows
-xdg-open index.html      # Linux
+# 3. Install dependencies
+npm install
+# or: yarn install
+# or: pnpm install
+
+# 4. Run the development server
+npm run dev
+# Open http://localhost:3000 to view the project
 ```
-> **No npm. No build step. No server needed.** Just open the HTML file.
-Option 2 — Live Server (VS Code)
-Install the Live Server extension
-Right-click `index.html` → Open with Live Server
-Auto-reloads on save ✨
-Option 3 — Deploy on GitHub Pages
-```bash
-# 1. Fork this repo on GitHub
-# 2. Settings → Pages → Deploy from branch → main → / (root)
-# 3. Live at: https://YOUR-USERNAME.github.io/futuristic-links-dashboard/
-```
+
+### Available Scripts
+
+| Script | Description |
+|--------|-------------|
+| `npm run dev` | Start development server (`next dev`) |
+| `npm run build` | Build for production (`next build`) |
+| `npm run start` | Start production server (`next start`) |
+
 ---
-🎨 Customization Guide
-Everything is controlled from the `DATA` object in `assets/js/main.js`:
-Edit Your Profile
+
+## 🌐 Deployment
+
+### GitHub Pages Deployment
+
+```bash
+# 1. Fork this repository on GitHub
+# 2. Go to Settings → Pages
+# 3. Set "Source" to: main branch / / (root)
+# 4. Save and wait for deployment
+
+# Live at: https://YOUR-USERNAME.github.io/futuristic-links-dashboard/
+```
+
+### Manual Export Deployment
+
+```bash
+# Build the static export
+npm run build
+
+# The output goes to .next/standalone/.next/public/
+# Deploy the contents of the .next folder to your preferred hosting
+```
+
+### Vercel Deployment (Recommended)
+
+```bash
+# Install Vercel CLI
+npm i -g vercel
+
+# Deploy
+vercel
+```
+
+---
+
+## ⚙️ Configuration
+
+### Environment Variables
+
+No environment variables are required for this project. All data is configured inline.
+
+### Customizing the Project
+
+#### Edit Profile Data
+
+Open `app/components/Profile.js` and modify the `data.profile` object:
+
 ```javascript
 profile: {
-  name:    "Your Name",
-  title:   "Your Job Title",
+  name: "Your Name",
+  title: "Your Job Title",
   tagline: "Your tagline here",
-  avatar:  "icon/your-photo.jpg",
-  badges:  ["Badge 1", "Badge 2", "Badge 3", "Badge 4"]
+  avatar: "/icon/your-photo.jpg",
+  badges: ["Badge 1", "Badge 2", "Badge 3", "Badge 4"]
 }
 ```
-Edit Stats Counter
-```javascript
-stats: [
-  { label: "Platforms", value: 26,  icon: "fa-solid fa-link" },
-  { label: "Profiles",  value: 10,  icon: "fa-solid fa-user-circle" },
-  { label: "Projects",  value: 3,   icon: "fa-solid fa-globe" },
-  { label: "Connect",   value: "∞", icon: "fa-solid fa-infinity", noCount: true }
-]
-```
-Add / Edit Links
+
+#### Add/Edit Links
+
+Open `app/page.js` and modify the `DATA.links` array:
+
 ```javascript
 links: [
   {
-    name:     "LinkedIn",
-    url:      "https://linkedin.com/in/yourname",
-    icon:     "fa-brands fa-linkedin-in",
-    color:    "#0A66C2",
+    name: "LinkedIn",
+    url: "https://linkedin.com/in/yourname",
+    icon: "fa-brands fa-linkedin-in",
+    color: "#0A66C2",
     category: "Professional"
   }
+  # ... add more links
 ]
 ```
-Available Categories
-Category	Used For
-`Professional`	LinkedIn, GitHub, Portfolio, ORCID
-`Dev`	LeetCode, Kaggle, HackerRank, Stack Overflow
-`Writing`	Medium, Dev.to, Hashnode, Substack
-`Social`	YouTube, X, Instagram, TikTok
-`Contact`	Gmail, Outlook
-> 👉 Find icon classes at [fontawesome.com/icons](https://fontawesome.com/icons)
----
-🔍 SEO Setup
-This project includes a complete SEO package:
-File	Purpose
-`index.html`	Full meta tags, OG, Twitter Card, Schema.org
-`robots.txt`	Crawler rules, AI bot blocking
-`sitemap.xml`	28 URLs + image sitemap
-`site.webmanifest`	PWA install, shortcuts, screenshots
-`schema.jsonld`	5 Schema.org types (Person, WebSite, WebPage, ProfilePage, ItemList)
-After Deploying — Submit to Search Engines
-```
-Google Search Console → Add Property → Submit Sitemap:
-https://yasirawan4831.github.io/futuristic-links-dashboard/sitemap.xml
 
-Bing Webmaster Tools → Submit URL:
-https://yasirawan4831.github.io/futuristic-links-dashboard/
+#### Available Categories
+
+| Category | Example Links |
+|----------|---------------|
+| `Professional` | LinkedIn, GitHub, Portfolio, ORCID |
+| `Dev` | LeetCode, Kaggle, HackerRank, Stack Overflow |
+| `Writing` | Medium, Dev.to, Hashnode, Substack |
+| `Social` | YouTube, X (Twitter), Instagram, TikTok |
+| `Contact` | Gmail, Outlook |
+
+#### Favicon & Branding
+
+The favicon is `public/icon/avatar.svg`. To update it, replace the SVG content while maintaining the same dimensions and format. The theme colors are controlled by CSS variables in `app/globals.css`:
+
+```css
+:root {
+  --cyan: #00f5ff;    /* Primary accent */
+  --magenta: #ff00c8; /* Secondary accent */
+  --green: #0dff7a;   /* Success/positive */
+  --amber: #ffb700;   /* Warning/action */
+}
 ```
+
 ---
-🔗 All Platform Links
-<div align="center">
-💼 Professional
-![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Portfolio](https://img.shields.io/badge/Portfolio-00eaff?style=for-the-badge&logo=vercel&logoColor=black)
-![Google Developer](https://img.shields.io/badge/Google%20Dev-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)
-![ASANI](https://img.shields.io/badge/ASANI-00c896?style=for-the-badge&logoColor=white)
-💻 Developer / Coding
-![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
-![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
-![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)
-![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)
-![CoderLegion](https://img.shields.io/badge/CoderLegion-8297ff?style=for-the-badge&logoColor=white)
-✍️ Blogging / Writing
-![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)
-![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)
-![Hashnode](https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)
-![Substack](https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white)
-📱 Social / Video
-![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
-![X (Twitter)](https://img.shields.io/badge/X%20(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white)
-![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
-![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)
-![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)
-![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)
-📧 Contact
-![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)
-![Outlook](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)
-</div>
+
+## 🔍 SEO Setup
+
+This project includes a complete SEO package:
+
+| File | Purpose |
+|------|---------|
+| `app/layout.js` | Meta tags, Open Graph, Twitter Cards, Schema.org, favicon, manifest |
+| `public/robots.txt` | Crawler rules, AI bot blocking (GPTBot, Claude, etc.) |
+| `public/sitemap.xml` | 28 URLs with image sitemap |
+| `public/site.webmanifest` | PWA install, shortcuts, screenshots |
+| `schema.jsonld` | 5 Schema.org types (Person, WebSite, WebPage, ProfilePage, ItemList) |
+
+### Post-Deployment Setup
+
+1. **Google Search Console** → Add Property → Submit Sitemap:
+   ```
+   https://yasirawan4831.github.io/futuristic-links-dashboard/sitemap.xml
+   ```
+
+2. **Bing Webmaster Tools** → Submit URL:
+   ```
+   https://yasirawan4831.github.io/futuristic-links-dashboard/
+   ```
+
+3. Submit your site to other search engines as needed.
+
 ---
-📝 Articles & Write-ups
-> Detailed articles about this project covering design decisions, JavaScript architecture, and animation techniques.
-<div align="center">
-Platform	Topic	Link
-![Substack](https://img.shields.io/badge/Substack-FF6719?style=flat-square&logo=substack&logoColor=white)	Project architecture, UI decisions & implementation	Read →
-![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)	JS logic, GSAP animations & dev flow	Read →
-![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)	Full overview: inspiration, stack & features	Read →
-</div>
+
+## 📱 responsive Design Breakpoints
+
+| Screen Width | Grid Columns | Card Layout |
+|--------------|--------------|-------------|
+| `>960px` | 3 columns | Vertical icon + label |
+| `600–960px` | 2 columns | Vertical icon + label |
+| `380–600px` | 2 columns | Compact |
+| `<380px` | 1 column | Horizontal |
+
 ---
-📊 GitHub Stats
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YasirAwan4831&show_icons=true&theme=radical&bg_color=0d0d0d&border_color=00f5ff&title_color=00f5ff&icon_color=ff00c8&text_color=eef2f7&hide_border=false&count_private=true" alt="GitHub Stats" height="165"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YasirAwan4831&layout=compact&theme=radical&bg_color=0d0d0d&border_color=00f5ff&title_color=00f5ff&text_color=eef2f7&hide_border=false&langs_count=6" alt="Top Languages" height="165"/>
-<br/><br/>
-<img src="https://streak-stats.demolab.com?user=YasirAwan4831&theme=radical&background=0d0d0d&border=00f5ff&stroke=7b00ff&ring=ff00c8&fire=ffb700&currStreakLabel=00f5ff&sideLabels=00f5ff&currStreakNum=ffffff&sideNums=ffffff&dates=a8b8c8" alt="Streak Stats"/>
-</div>
----
-📫 Contact
-<div align="center">
-<a href="mailto:my3154831409@gmail.com">
-  <img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://linkedin.com/in/yasirawan4831">
-  <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://github.com/YasirAwan4831">
-  <img src="https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://yasirawaninfo.vercel.app/">
-  <img src="https://img.shields.io/badge/Visit%20Portfolio-00f5ff?style=for-the-badge&logo=vercel&logoColor=black"/>
-</a>
-</div>
----
-🤝 Contributing
-Contributions are what make open source amazing! Any contributions are greatly appreciated.
+
+## 🤝 Contributing
+
+Contributions are welcome! Please see the [Contributing Guide](.github/CONTRIBUTING.md) for details.
+
 ```bash
 # 1. Fork the project
 # 2. Create your feature branch
@@ -400,51 +299,58 @@ git push origin feature/AmazingFeature
 
 # 5. Open a Pull Request
 ```
-Ideas for contributions:
-🎨 New color themes
-🃏 New card hover effects
-📊 Analytics integration
-🌐 i18n / multi-language support
-🖼️ New background animation styles
-🔍 Search / filter links feature
+
+**Ideas for contributions:**
+- 🎨 New color themes
+- 🃏 New card hover effects
+- 📊 Analytics integration
+- 🌐 i18n / multi-language support
+- 🖼️ New background animation styles
+- 🔍 Search / filter links feature
+
 ---
-⭐ Support
-<div align="center">
+
+## ⭐ Support
+
 If this project helped you, please consider:
-<a href="https://github.com/YasirAwan4831/futuristic-links-dashboard/stargazers">
-  <img src="https://img.shields.io/badge/⭐%20Star%20This%20Repo-ffb700?style=for-the-badge&labelColor=0d0d0d"/>
-</a>
-&nbsp;
-<a href="https://github.com/YasirAwan4831/futuristic-links-dashboard/fork">
-  <img src="https://img.shields.io/badge/🍴%20Fork%20It-7b00ff?style=for-the-badge&labelColor=0d0d0d"/>
-</a>
-&nbsp;
-<a href="https://github.com/YasirAwan4831/futuristic-links-dashboard/issues">
-  <img src="https://img.shields.io/badge/🐛%20Report%20a%20Bug-ff00c8?style=for-the-badge&labelColor=0d0d0d"/>
-</a>
-<br/><br/>
-<img src="https://img.shields.io/badge/Made%20with-❤️%20%26%20JavaScript-F7DF1E?style=for-the-badge&labelColor=0d0d0d&logo=javascript"/>
-&nbsp;
-<img src="https://img.shields.io/badge/From-Pakistan%20🇵🇰-00f5ff?style=for-the-badge&labelColor=0d0d0d"/>
-</div>
+
+<p align="center">
+  <a href="https://github.com/YasirAwan4831/futuristic-links-dashboard/stargazers">
+    <img src="https://img.shields.io/badge/⭐%20Star%20This%20Repo-ffb700?style=for-the-badge&labelColor=0d0d0d" alt="Star"/>
+  </a>
+  <a href="https://github.com/YasirAwan4831/futuristic-links-dashboard/fork">
+    <img src="https://img.shields.io/badge/🍴%20Fork%20It-7b00ff?style=for-the-badge&labelColor=0d0d0d" alt="Fork"/>
+  </a>
+  <a href="https://github.com/YasirAwan4831/futuristic-links-dashboard/issues">
+    <img src="https://img.shields.io/badge/🐛%20Report%20a%20Bug-ff00c8?style=for-the-badge&labelColor=0d0d0d" alt="Bug Report"/>
+  </a>
+</p>
+
+<p align="center">
+  Made with ❤️ & JavaScript · From Pakistan 🇵🇰
+</p>
+
 ---
-<!-- ══════════════════════════════════════════════════════
-     FOOTER WAVE
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00c8,30:7b00ff,70:00f5ff,100:0dff7a&height=140&section=footer&fontSize=16&fontColor=ffffff&text=Thank%20you%20for%20visiting!%20⭐%20Star%20if%20you%20liked%20it&fontAlignY=65&animation=fadeIn" width="100%"/>
+
+## 📄 License
+
+This project is licensed under the **MIT License** – see the [LICENSE](LICENSE) file for details.
+
+---
+
+## 👨‍💻 Author
+
+**Muhammad Yasir**  
+Full-Stack Web Developer · AI Automation enthusiast · From Pakistan 🇵🇰
+
+- 💼 [Portfolio](https://yasirawaninfo.vercel.app/)
+- 📧 [Email](mailto:my3154831409@gmail.com)
+- 💼 [LinkedIn](https://linkedin.com/in/yasirawan4831)
+- 🐦 [GitHub](https://github.com/YasirAwan4831)
+- 🌐 [Live Demo](https://yasirawan4831.github.io/futuristic-links-dashboard/)
+
+---
+
 <div align="center">
-  <sub>
-    © 2026 Muhammad Yasir &nbsp;·&nbsp;
-    <a href="https://github.com/YasirAwan4831/futuristic-links-dashboard/blob/main/LICENSE">MIT License</a> &nbsp;·&nbsp;
-    <a href="https://yasirawaninfo.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-    <a href="https://yasirawan4831.github.io/futuristic-links-dashboard/">Live Demo</a>
-  </sub>
+  <sub>© 2026 Muhammad Yasir</sub>
 </div>
-
-
-
-
-
-
-
-
-
