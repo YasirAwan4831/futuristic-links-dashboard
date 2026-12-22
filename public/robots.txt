@@ -57,7 +57,7 @@ Allow: /
 Crawl-delay: 5
 
 User-agent: Googlebot-Image
-Allow: /icon/
+Allow: /futuristic-links-dashboard/icon/
 
 # ── Bing ──
 User-agent: Bingbot

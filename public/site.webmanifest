@@ -1,4 +1,3 @@
-site.webmanifest
 {
   "name": "Muhammad Yasir | Link Dashboard",
   "short_name": "Yasir Links",
@@ -17,76 +16,70 @@ site.webmanifest
 
   "icons": [
     {
-      "src": "icon/icon.jpeg",
+      "src": "/futuristic-links-dashboard/icon/avatar.svg",
       "sizes": "48x48",
-      "type": "image/jpeg",
+      "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "icon/icon.jpeg",
+      "src": "/futuristic-links-dashboard/icon/avatar.svg",
       "sizes": "72x72",
-      "type": "image/jpeg",
+      "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "icon/icon.jpeg",
+      "src": "/futuristic-links-dashboard/icon/avatar.svg",
       "sizes": "96x96",
-      "type": "image/jpeg",
+      "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "icon/icon.jpeg",
+      "src": "/futuristic-links-dashboard/icon/avatar.svg",
       "sizes": "128x128",
-      "type": "image/jpeg",
+      "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "icon/icon.jpeg",
+      "src": "/futuristic-links-dashboard/icon/avatar.svg",
       "sizes": "144x144",
-      "type": "image/jpeg",
+      "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "icon/icon.jpeg",
+      "src": "/futuristic-links-dashboard/icon/avatar.svg",
       "sizes": "152x152",
-      "type": "image/jpeg",
+      "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "icon/icon.jpeg",
+      "src": "/futuristic-links-dashboard/icon/avatar.svg",
       "sizes": "180x180",
-      "type": "image/jpeg",
+      "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "icon/icon.jpeg",
+      "src": "/futuristic-links-dashboard/icon/avatar.svg",
       "sizes": "192x192",
-      "type": "image/jpeg",
+      "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "icon/icon.jpeg",
+      "src": "/futuristic-links-dashboard/icon/avatar.svg",
       "sizes": "256x256",
-      "type": "image/jpeg",
+      "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "icon/icon.jpeg",
+      "src": "/futuristic-links-dashboard/icon/avatar.svg",
       "sizes": "384x384",
-      "type": "image/jpeg",
+      "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "icon/icon.jpeg",
+      "src": "/futuristic-links-dashboard/icon/avatar.svg",
       "sizes": "512x512",
-      "type": "image/jpeg",
+      "type": "image/svg+xml",
       "purpose": "any"
-    },
-    {
-      "src": "icon/image (4).png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
     }
   ],
 
@@ -96,43 +89,43 @@ site.webmanifest
       "short_name": "GitHub",
       "description": "View Muhammad Yasir's open-source projects and code on GitHub",
       "url": "/futuristic-links-dashboard/?ref=shortcut-github",
-      "icons": [{ "src": "icon/icon.jpeg", "sizes": "96x96", "type": "image/jpeg" }]
+      "icons": [{ "src": "/futuristic-links-dashboard/icon/avatar.svg", "sizes": "96x96", "type": "image/svg+xml" }]
     },
     {
       "name": "LinkedIn Profile",
       "short_name": "LinkedIn",
       "description": "Connect with Muhammad Yasir professionally on LinkedIn",
       "url": "/futuristic-links-dashboard/?ref=shortcut-linkedin",
-      "icons": [{ "src": "icon/icon.jpeg", "sizes": "96x96", "type": "image/jpeg" }]
+      "icons": [{ "src": "/futuristic-links-dashboard/icon/avatar.svg", "sizes": "96x96", "type": "image/svg+xml" }]
     },
     {
       "name": "Main Portfolio",
       "short_name": "Portfolio",
       "description": "Explore Muhammad Yasir's full-stack web development portfolio",
       "url": "/futuristic-links-dashboard/?ref=shortcut-portfolio",
-      "icons": [{ "src": "icon/icon.jpeg", "sizes": "96x96", "type": "image/jpeg" }]
+      "icons": [{ "src": "/futuristic-links-dashboard/icon/avatar.svg", "sizes": "96x96", "type": "image/svg+xml" }]
     },
     {
       "name": "AI Internship Portfolio",
       "short_name": "AI Portfolio",
       "description": "View Muhammad Yasir's AI & automation internship projects",
       "url": "/futuristic-links-dashboard/?ref=shortcut-ai",
-      "icons": [{ "src": "icon/icon.jpeg", "sizes": "96x96", "type": "image/jpeg" }]
+      "icons": [{ "src": "/futuristic-links-dashboard/icon/avatar.svg", "sizes": "96x96", "type": "image/svg+xml" }]
     }
   ],
 
   "screenshots": [
     {
-      "src": "icon/image (4).png",
+      "src": "/futuristic-links-dashboard/icon/avatar.svg",
       "sizes": "1280x800",
-      "type": "image/png",
+      "type": "image/svg+xml",
       "form_factor": "wide",
       "label": "Muhammad Yasir Link Dashboard — Desktop View"
     },
     {
-      "src": "icon/image (4).png",
+      "src": "/futuristic-links-dashboard/icon/avatar.svg",
       "sizes": "390x844",
-      "type": "image/png",
+      "type": "image/svg+xml",
       "form_factor": "narrow",
       "label": "Muhammad Yasir Link Dashboard — Mobile View"
     }

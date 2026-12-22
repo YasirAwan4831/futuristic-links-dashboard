@@ -1,3 +1,0 @@
-/* Critical — prevents white flash before JS loads */
-html, body { margin: 0; padding: 0; background: #000000; }
-#app { min-height: 100vh; }

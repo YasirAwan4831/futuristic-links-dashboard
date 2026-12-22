@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <url>
+    <loc>https://yasirawan4831.github.io/futuristic-links-dashboard/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://yasirawan4831.github.io/futuristic-links-dashboard/icon/avatar.svg</image:loc>
+      <image:title>Muhammad Yasir Link Dashboard</image:title>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://yasirawan4831.github.io/futuristic-links-dashboard/?ref=shortcut-github</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://yasirawan4831.github.io/futuristic-links-dashboard/?ref=shortcut-linkedin</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://yasirawan4831.github.io/futuristic-links-dashboard/?ref=shortcut-portfolio</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://yasirawan4831.github.io/futuristic-links-dashboard/?ref=shortcut-ai</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+</urlset>
