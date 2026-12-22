@@ -1,0 +1,162 @@
+{
+  "name": "Muhammad Yasir | Link Dashboard",
+  "short_name": "Yasir Links",
+  "description": "Central hub for all links by Muhammad Yasir — social media, professional profiles, portfolios, and more in one place.",
+  "start_url": "/",
+  "scope": "/",
+  "id": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui", "browser"],
+  "orientation": "portrait-primary",
+  "background_color": "#000000",
+  "theme_color": "#00f5ff",
+  "lang": "en-US",
+  "dir": "ltr",
+  "categories": ["portfolio", "social", "productivity", "developer"],
+
+  "icons": [
+    {
+      "src": "/icon/avatar.svg",
+      "sizes": "48x48",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon/avatar.svg",
+      "sizes": "72x72",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon/avatar.svg",
+      "sizes": "96x96",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon/avatar.svg",
+      "sizes": "128x128",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon/avatar.svg",
+      "sizes": "144x144",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon/avatar.svg",
+      "sizes": "152x152",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon/avatar.svg",
+      "sizes": "180x180",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon/avatar.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon/avatar.svg",
+      "sizes": "256x256",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon/avatar.svg",
+      "sizes": "384x384",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon/avatar.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+
+  "shortcuts": [
+    {
+      "name": "GitHub Profile",
+      "short_name": "GitHub",
+      "description": "View Muhammad Yasir's open-source projects and code on GitHub",
+      "url": "/?ref=shortcut-github",
+      "icons": [{ "src": "/icon/avatar.svg", "sizes": "96x96", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "LinkedIn Profile",
+      "short_name": "LinkedIn",
+      "description": "Connect with Muhammad Yasir professionally on LinkedIn",
+      "url": "/?ref=shortcut-linkedin",
+      "icons": [{ "src": "/icon/avatar.svg", "sizes": "96x96", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Main Portfolio",
+      "short_name": "Portfolio",
+      "description": "Explore Muhammad Yasir's full-stack web development portfolio",
+      "url": "/?ref=shortcut-portfolio",
+      "icons": [{ "src": "/icon/avatar.svg", "sizes": "96x96", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "AI Internship Portfolio",
+      "short_name": "AI Portfolio",
+      "description": "View Muhammad Yasir's AI & automation internship projects",
+      "url": "/?ref=shortcut-ai",
+      "icons": [{ "src": "/icon/avatar.svg", "sizes": "96x96", "type": "image/svg+xml" }]
+    }
+  ],
+
+  "screenshots": [
+    {
+      "src": "/icon/avatar.svg",
+      "sizes": "1280x800",
+      "type": "image/svg+xml",
+      "form_factor": "wide",
+      "label": "Muhammad Yasir Link Dashboard — Desktop View"
+    },
+    {
+      "src": "/icon/avatar.svg",
+      "sizes": "390x844",
+      "type": "image/svg+xml",
+      "form_factor": "narrow",
+      "label": "Muhammad Yasir Link Dashboard — Mobile View"
+    }
+  ],
+
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://yasirawan4831.github.io/futuristic-links-dashboard/"
+    }
+  ],
+  "prefer_related_applications": false,
+
+  "protocol_handlers": [
+    {
+      "protocol": "web+yasirlinks",
+      "url": "/?protocol=%s"
+    }
+  ],
+
+  "share_target": {
+    "action": "/",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+
+  "edge_side_panel": {
+    "preferred_width": 400
+  }
+}
