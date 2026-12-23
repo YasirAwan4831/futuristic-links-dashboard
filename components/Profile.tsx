@@ -44,4 +44,3 @@ export default function Profile({ data }: { data: { profile: { name: string; tit
     </section>
   );
 }
-EOF
