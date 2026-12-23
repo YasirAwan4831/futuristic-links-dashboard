@@ -3,6 +3,16 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 
+interface Particle {
+  x: number;
+  y: number;
+  vx: number;
+  vy: number;
+  r: number;
+  opacity: number;
+  color: string;
+}
+
 export default function ParticleBackground() {
   const canvasRef = useRef(null);
 
@@ -12,7 +22,7 @@ export default function ParticleBackground() {
     let animationFrameId;
     const mouse = { x: -9999, y: -9999 };
     
-    let W, H, particles = [];
+    let W, H, particles: Particle[] = [];
     const PARTICLE_COUNT = 110;
     const LINK_DIST = 140;
     const MOUSE_PUSH = 110;
@@ -27,7 +37,7 @@ export default function ParticleBackground() {
     window.addEventListener("resize", resize);
     resize();
     
-    const handleMouseMove = (e) => {
+    const handleMouseMove = (e: MouseEvent) => {
       mouse.x = e.clientX;
       mouse.y = e.clientY;
     };
@@ -39,62 +49,65 @@ export default function ParticleBackground() {
     window.addEventListener("mousemove", handleMouseMove);
     window.addEventListener("mouseleave", handleMouseLeave);
     
-    class Particle {
-      constructor() {
-        this.reset(true);
-      }
-      
-      reset(random) {
-        this.x = random ? Math.random() * W : (Math.random() < 0.5 ? -5 : W + 5);
-        this.y = random ? Math.random() * H : Math.random() * H;
-        this.vx = (Math.random() - 0.5) * 0.5;
-        this.vy = (Math.random() - 0.5) * 0.5;
-        this.r = Math.random() * 1.4 + 0.8;
-        this.opacity = Math.random() * 0.5 + 0.5;
-        this.color = COLORS[Math.floor(Math.random() * COLORS.length)];
-      }
-      
-      move() {
-        const dx = this.x - mouse.x;
-        const dy = this.y - mouse.y;
+    function createParticle(random: boolean = false) {
+      return {
+        x: random ? Math.random() * W : (Math.random() < 0.5 ? -5 : W + 5),
+        y: random ? Math.random() * H : Math.random() * H,
+        vx: (Math.random() - 0.5) * 0.5,
+        vy: (Math.random() - 0.5) * 0.5,
+        r: Math.random() * 1.4 + 0.8,
+        opacity: Math.random() * 0.5 + 0.5,
+        color: COLORS[Math.floor(Math.random() * COLORS.length)],
+      };
+    }
+    
+    for (let i = 0; i < PARTICLE_COUNT; i++) {
+      particles.push(createParticle(true));
+    }
+    
+    function moveParticles() {
+      for (let i = 0; i < particles.length; i++) {
+        const particle = particles[i];
+        const dx = particle.x - mouse.x;
+        const dy = particle.y - mouse.y;
         const dist = Math.sqrt(dx * dx + dy * dy);
         
         if (dist < MOUSE_PUSH && dist > 0) {
           const force = (MOUSE_PUSH - dist) / MOUSE_PUSH * 0.85;
-          this.vx += (dx / dist) * force;
-          this.vy += (dy / dist) * force;
+          particle.vx += (dx / dist) * force;
+          particle.vy += (dy / dist) * force;
         }
         
-        this.vx *= 0.99;
-        this.vy *= 0.99;
+        particle.vx *= 0.99;
+        particle.vy *= 0.99;
         
-        const speed = Math.sqrt(this.vx * this.vx + this.vy * this.vy);
+        const speed = Math.sqrt(particle.vx * particle.vx + particle.vy * particle.vy);
         if (speed > 1.6) {
-          this.vx = (this.vx / speed) * 1.6;
-          this.vy = (this.vy / speed) * 1.6;
+          particle.vx = (particle.vx / speed) * 1.6;
+          particle.vy = (particle.vy / speed) * 1.6;
         }
         
-        this.x += this.vx;
-        this.y += this.vy;
+        particle.x += particle.vx;
+        particle.y += particle.vy;
         
-        if (this.x < -10) this.x = W + 10;
-        if (this.x > W + 10) this.x = -10;
-        if (this.y < -10) this.y = H + 10;
-        if (this.y > H + 10) this.y = -10;
-      }
-      
-      draw() {
-        const isLight = false;
-        const c = isLight ? "rgba(0,122,204," : this.color;
-        
-        ctx.fillStyle = c + (this.opacity * (isLight ? 0.6 : 1)) + ")";
-        ctx.beginPath();
-        ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
-        ctx.fill();
+        if (particle.x < -10) particle.x = W + 10;
+        if (particle.x > W + 10) particle.x = -10;
+        if (particle.y < -10) particle.y = H + 10;
+        if (particle.y > H + 10) particle.y = -10;
       }
     }
     
-    function connect() {
+    function drawParticles() {
+      ctx.clearRect(0, 0, W, H);
+      particles.forEach(particle => {
+        ctx.fillStyle = particle.color + (particle.opacity * 0.6) + ")";
+        ctx.beginPath();
+        ctx.arc(particle.x, particle.y, particle.r, 0, Math.PI * 2);
+        ctx.fill();
+      });
+    }
+    
+    function connectParticles() {
       for (let i = 0; i < particles.length; i++) {
         for (let j = i + 1; j < particles.length; j++) {
           const dx = particles[i].x - particles[j].x;
@@ -114,17 +127,11 @@ export default function ParticleBackground() {
       }
     }
     
-    for (let i = 0; i < PARTICLE_COUNT; i++) {
-      particles.push(new Particle());
-    }
-    
     function animate() {
       ctx.clearRect(0, 0, W, H);
-      particles.forEach(p => {
-        p.move();
-        p.draw();
-      });
-      connect();
+      moveParticles();
+      drawParticles();
+      connectParticles();
       animationFrameId = requestAnimationFrame(animate);
     }
     
@@ -139,3 +146,4 @@ export default function ParticleBackground() {
   }, []);
   
   return <canvas ref={canvasRef} id="ai-bg" />;
+}

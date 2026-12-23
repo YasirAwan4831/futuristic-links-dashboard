@@ -9,7 +9,6 @@ import ThemeToggle from "../components/ThemeToggle";
 import ScrollToTop from "../components/ScrollToTop";
 import Footer from "../components/Footer";
 
-// Inline data to avoid circular dependency issues
 const DATA = {
   profile: {
     name: "Muhammad Yasir",
@@ -89,7 +88,7 @@ export default function Home() {
           opacity: 0,
           duration: 0.8,
           ease: "back.out(2)",
-          delay: 0.1,
+          delay: 0.1
         });
       }
 
@@ -100,7 +99,7 @@ export default function Home() {
           skewX: -6,
           duration: 1,
           ease: "power4.out",
-          delay: 0.5,
+          delay: 0.5
         });
       }
 
@@ -110,7 +109,7 @@ export default function Home() {
           y: 20,
           duration: 0.7,
           ease: "power3.out",
-          delay: 0.85,
+          delay: 0.85
         });
       }
 
@@ -120,7 +119,7 @@ export default function Home() {
           y: 15,
           duration: 0.6,
           ease: "power2.out",
-          delay: 1.0,
+          delay: 1.0
         });
       }
 
@@ -132,7 +131,7 @@ export default function Home() {
           duration: 0.5,
           ease: "back.out(2)",
           stagger: 0.1,
-          delay: 1.15,
+          delay: 1.15
         });
       }
 
@@ -141,7 +140,7 @@ export default function Home() {
         scaleX: 0.3,
         duration: 0.8,
         ease: "power3.out",
-        delay: 1.4,
+        delay: 1.4
       });
 
       if (cards.length > 0) {
@@ -151,7 +150,7 @@ export default function Home() {
 
         cards.forEach((card) => {
           // @ts-ignore - dataset property added dynamically
-          card.dataset.floatY = -4 - Math.random() * 3;
+          (card as any).dataset.floatY = -4 - Math.random() * 3;
         });
 
         gsap.from(cards, {
@@ -162,7 +161,7 @@ export default function Home() {
           duration: cardRevealDuration,
           ease: "back.out(1.6)",
           stagger: { amount: cardStaggerAmount, from: "start" },
-          delay: cardRevealDelay,
+          delay: cardRevealDelay
         });
 
         gsap.delayedCall(
@@ -173,14 +172,14 @@ export default function Home() {
             cards.forEach((card, i) => {
               // @ts-ignore - dataset property added dynamically
               cardFloatTweens.push(
-                gsap.to(card as HTMLElement, {
+                gsap.to(card as any, {
                   // @ts-ignore - dataset property added dynamically
-                  y: Number(card.dataset.floatY),
+                  y: Number((card as any).dataset.floatY),
                   repeat: -1,
                   yoyo: true,
                   duration: 2.8 + Math.random() * 1.2,
                   ease: "sine.inOut",
-                  delay: i * 0.18,
+                  delay: i * 0.18
                 })
               );
             });
@@ -193,7 +192,7 @@ export default function Home() {
           opacity: 0,
           y: 20,
           duration: 0.6,
-          delay: 2.8,
+          delay: 2.8
         });
       }
 
@@ -204,7 +203,7 @@ export default function Home() {
           yoyo: true,
           duration: 3.2,
           ease: "sine.inOut",
-          delay: 2.0,
+          delay: 2.0
         });
       }
 
@@ -215,7 +214,7 @@ export default function Home() {
           yoyo: true,
           duration: 4,
           ease: "sine.inOut",
-          delay: 2.5,
+          delay: 2.5
         });
       }
     }, appRef);

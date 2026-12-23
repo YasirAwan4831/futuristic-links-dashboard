@@ -12,7 +12,8 @@ export default function Profile({ data }: { data: { profile: { name: string; tit
           alt={`${data.profile.name} profile photo`}
           loading="eager"
           onError={(e) => {
-            e.target.style.display = "none";
+            const target = e.target as HTMLImageElement;
+            target.style.display = "none";
             const fallback = document.createElement("div");
             fallback.style.width = "100%";
             fallback.style.height = "100%";
@@ -26,7 +27,7 @@ export default function Profile({ data }: { data: { profile: { name: string; tit
             fallback.style.background = "var(--bg-card)";
             fallback.style.textAlign = "center";
             fallback.textContent = "MY";
-            e.target.parentNode.appendChild(fallback);
+            target.parentNode?.appendChild(fallback);
           }}
         />
       </div>

@@ -42,7 +42,7 @@ export default function LinkCard({ link }: { link: { name: string; url: string; 
       onMouseDown={handleMouseDown}
       onMouseUp={handleMouseUp}
       onTouchStart={handleMouseEnter}
-      onTouchEnd={handleMouseLeave}
+      onTouchEnd={handleMouseUp}
     >
       <i className={`${link.icon}`} style={{ color: link.color }} aria-hidden="true"></i>
       <span>{link.name}</span>

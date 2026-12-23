@@ -10,7 +10,7 @@ export const metadata = {
     follow: true,
     maxSnippet: -1,
     maxImagePreview: "large",
-    maxVideoPreview: -1,
+    maxVideoPreview: -1
   },
   openGraph: {
     type: "website",
@@ -20,27 +20,27 @@ export const metadata = {
       "All important links of Muhammad Yasir – social, professional, and more.",
     images: [
       {
-        url: "/icon/avatar.svg",
+        url: "/futuristic-links-dashboard/favicon.ico",
         width: 512,
         height: 521,
-        alt: "Muhammad Yasir Link Dashboard",
-      },
-    ],
+        alt: "Muhammad Yasir Link Dashboard"
+      }
+    ]
   },
   twitter: {
     card: "summary_large_image",
     url: "https://yasirawan4831.github.io/futuristic-links-dashboard/",
     title: "Muhammad Yasir | Link Dashboard",
     description: "Central hub for all links by Muhammad Yasir.",
-    images: ["/icon/avatar.svg"],
+    images: ["/futuristic-links-dashboard/favicon.ico"]
   },
   manifest: "/futuristic-links-dashboard/site.webmanifest",
-  favicon: "/futuristic-links-dashboard/icon/avatar.svg",
-  metadataBase: new URL("https://yasirawan4831.github.io/futuristic-links-dashboard/"),
+  favicon: "/futuristic-links-dashboard/favicon.ico",
+  metadataBase: new URL("https://yasirawan4831.github.io/futuristic-links-dashboard/")
 };
 
 export const viewport = {
-  themeColor: "#00f5ff",
+  themeColor: "#00f5ff"
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

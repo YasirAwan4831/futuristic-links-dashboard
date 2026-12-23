@@ -7,4 +7,3 @@ export default function MainWrapper({ children }: { children: React.ReactNode })
     </div>
   );
 }
-EOF
